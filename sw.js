@@ -1,4 +1,4 @@
-var CACHE = 'consulta-v01';
+var CACHE = 'consulta-v02';
 var ARCHIVOS = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
